@@ -1,0 +1,63 @@
+div {
+    --brown: #642;
+    --yellow: #fd6;
+    font-size: 1vmin;
+    width: 80em;
+    height: 80em;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(farthest-side, var(--brown) 99%, #0000) 84.5% 4.5% / 6em 3em,
+    radial-gradient(farthest-side, var(--brown) 99%, #0000) 56.5% 5.5% / 6em 3em,
+    radial-gradient(100% 90% at 110% 90%, #0000 85%, var(--brown) 0 99%, #0000 0) 77% 6% / 12em 12em,
+    radial-gradient(80% 75% at 80% 60%, #0000 85%, var(--brown) 0 99%, #0000 0) 57% 8% / 15em 16em,
+    conic-gradient(at 0 100%, #0000 30deg, var(--brown) 0 72deg, #0000 0) 27% 87% / 20% 20%,
+    radial-gradient(farthest-side, #def 85%, #abd 0 99%, #0000 0) 17% 43% / 28% 25%,
+    radial-gradient(farthest-side, #def 85%, #abd 0 99%, #0000 0) 35% 30% / 25% 28%;
+    background-repeat: no-repeat;
+
+
+    &::after {
+        content: '';
+        position: absolute;
+        width: 48%;
+        height: 40%;
+        border: 1em solid var(--brown);
+        border-radius: 100% / 120% 120% 90% 85%;
+        top: 20%;
+        right: 10%;
+        rotate: -5deg;
+        background: radial-gradient(farthest-side circle at 50% 0, #0000 60%, var(--brown) 0 99%, #0000 0) 61% 70% / 6em 3em,
+        radial-gradient(circle at 38% 57%, #fff 1em, #0000 0),
+        radial-gradient(circle at 73% 54%, #fff 1em, #0000 0),
+        radial-gradient(circle at 41% 60%, var(--brown) 3em, #0000 0),
+        radial-gradient(circle at 76% 57%, var(--brown) 3em, #0000 0),
+        radial-gradient(farthest-side, #fa4 50%, #0000 0) 28% 75% / 8em 5em,
+        radial-gradient(farthest-side, #fa4 50%, #0000 0) 93% 75% / 8em 5em,
+        var(--yellow);
+        background-repeat: no-repeat;
+        box-shadow: inset -4em 2em 2em #ffc3,
+        inset 2em -2em 2em #8002;
+    }
+
+    &::before {
+        content: '';
+        position: absolute;
+        width: 55%;
+        height: 45%;
+        border: 1em solid var(--brown);
+        border-radius: 100% 120% 100% 100%/ 90% 90% 115% 115%;
+        top: 45%;
+        left: 20%;
+        rotate: -15deg;
+        background: radial-gradient(85% 80% at 88% 10%, #8002 55%, #0000 60%),
+        radial-gradient(70% 90% at 80% 10%, var(--yellow) 65%, #0000 0),
+        radial-gradient(85% 110% at 73% 18%, var(--brown) 65%, #0000 0),
+        radial-gradient(65% 70% at 67% 35%, var(--yellow) 99%, #0000 0),
+        var(--brown);
+        background-repeat: no-repeat;
+
+
+    }
+}
